@@ -1,0 +1,15 @@
+{
+  "name": "sogi_pll_ethernet_app",
+  "type": "HOST",
+  "platform": "C:\\Users\\user\\Documents\\vitis_inzynierka\\sogi_pll_ethernet_platform\\export\\sogi_pll_ethernet_platform\\sogi_pll_ethernet_platform.xpfm",
+  "domain": "standalone_ps7_cortexa9_0",
+  "cpuInstance": "ps7_cortexa9_0",
+  "cpuType": "cortex-a9",
+  "os": "standalone",
+  "configuration": {
+    "componentType": "HOST",
+    "hostToolchainConfigurations": []
+  },
+  "domainRealName": "standalone_ps7_cortexa9_0",
+  "applicationFlow": "EMBEDDED"
+}
